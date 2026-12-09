@@ -1,3 +1,12 @@
+### 0.1.10
+
+
+
+* `mulle_pointerfifo_init` now allocates its storage with
+  `mulle_allocator_allocarray,` so an oversized element count is rejected
+  instead of silently overflowing the byte count
+* the now-redundant overflow assertion is removed
+
 ### 0.1.9
 
 
