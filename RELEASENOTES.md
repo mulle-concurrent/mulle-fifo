@@ -1,6 +1,11 @@
 ### 0.1.10
 
 
+* dependencies are no longer resolved during the header/compile phases of a parallel multi-phase craft, so a dependent project no longer aborts with `"&lt;DEPENDENCY&gt;_LIBRARY` was not found"
+* header-only (INTERFACE) libraries no longer inherit a stale compile/link target, which previously caused `target "" is not built by this project` errors and is still detected correctly by callers
+
+
+
 
 * `mulle_pointerfifo_init` now allocates its storage with
   `mulle_allocator_allocarray,` so an oversized element count is rejected
